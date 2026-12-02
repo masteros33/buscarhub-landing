@@ -34,9 +34,9 @@ Direction for the marketing site. Tokens, type and components are in `DESIGN.md`
 | Accent | Green only for "this is the action" and "this is fine" |
 | Type | Geist 500 headings at -0.02em; Geist Mono for times, codes and receipt text |
 | Section rhythm | 96px between sections on desktop, 64px on phones |
-| Hero | Left-aligned split: words left, the till and its receipt right; one button and a text link |
+| Hero | Left-aligned split: words left, the owner's first screen right (what waits for them across Shop, HRM, Payroll and CRM); one button and a text link |
 | Lists of things | Ruled rows, not card grids |
-| Motion | Only the hero till moves, and it shows an offer being applied; off screen it pauses; with reduced motion it shows the end state |
+| Motion | Nothing on the home page loops; sections fade up once. The explainers on the other pages pause off screen. With reduced motion everything shows its end state |
 
 ## Banned here
 
