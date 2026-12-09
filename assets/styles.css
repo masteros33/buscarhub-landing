@@ -388,97 +388,32 @@ h1.t-sec{font-size:40px;line-height:44px}
 }
 
 /* ======================================================================
-   NITA layer (9 Dec 2026). The look of nita.gov.gh laid over the pages:
-   Outfit, Material Symbols Outlined, bold headings at normal tracking,
-   slate hairlines on white cards that lift on hover, pill buttons in deep
-   green, emerald icon tiles, dark green bands. Values in tokens.css.
+   Blend layer (9 Dec 2026): the light cream build above, with two things
+   kept from the nita.gov.gh look: Outfit for words and Material Symbols
+   Outlined for icons, plus NITA's round icon tiles and its hover lift.
+   Geist Mono stays for codes, times and receipt text.
    ====================================================================== */
 body{font-size:16px;line-height:24px}
-h1,h2,h3,h4{font-weight:var(--weight-heading);letter-spacing:0}
+h1,h2,h3,h4,.t-hero,.t-sec,.t-sub,.fam h3,.reach h2,.card__foot h3,.plan h3,.combo h3,.always h3,.steps b{font-weight:var(--weight-heading)}
 
-/* icons: one Material Symbols span per icon, sized by --ms */
+/* icons: thin strokes at rest to suit the light page; filled when their card is pointed at */
 .ms{
   font-family:"Material Symbols Outlined";font-weight:normal;font-style:normal;
   font-size:var(--ms,24px);line-height:1;width:1em;height:1em;
   display:inline-block;flex:none;overflow:hidden;white-space:nowrap;direction:ltr;
   letter-spacing:normal;text-transform:none;word-wrap:normal;user-select:none;
-  -webkit-font-feature-settings:"liga";font-feature-settings:"liga";-webkit-font-smoothing:antialiased;
-  font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24;
+  font-feature-settings:"liga";-webkit-font-smoothing:antialiased;
+  font-variation-settings:"FILL" 0,"wght" 300,"GRAD" 0,"opsz" 24;
+  transition:font-variation-settings .15s cubic-bezier(.22,.7,.26,1);
 }
+.btn .ms,.link .ms,.pill .ms,.banner .ms,.ck .ms,.plan__list .ms,.checks .ms{font-variation-settings:"FILL" 0,"wght" 500,"GRAD" 0,"opsz" 20}
+:is(.fam--link,.card,.combo,.plan):hover :is(.fam__ico,.sys__ico,.wait__ico) .ms{font-variation-settings:"FILL" 1,"wght" 300,"GRAD" 0,"opsz" 24}
 
-/* header and menu */
-.hdr{background:var(--surface)}
-.hdr.stuck{border-bottom-color:var(--neutral-100);box-shadow:var(--shadow-sm)}
-.brand__name{font-size:18px;font-weight:700;letter-spacing:0;color:var(--primary)}
-.nav a{font-size:16px;font-weight:500;color:#364153;border-radius:var(--radius-md)}
-.nav a:hover{color:var(--primary);background:transparent}
-.nav a[aria-current=page]{color:var(--primary);font-weight:600}
+/* round icon tiles, from NITA, in the site's own pale green */
+.fam__ico,.sys__ico,.wait__ico{border-radius:var(--radius-full);border:0;background:var(--accent-50);color:var(--accent-700)}
+.fam--soon .fam__ico{background:var(--bg-secondary);color:var(--text-secondary)}
 
-/* buttons: pills, weight 600 */
-.btn{height:var(--control-h);padding:0 20px;font-weight:600;letter-spacing:0;box-shadow:none;border-color:var(--neutral-300)}
-.btn:hover{background:var(--surface-low);border-color:var(--neutral-400)}
-.btn--dark,.btn--accent{background:var(--action);border-color:var(--action);color:var(--white)}
-.btn--dark:hover,.btn--accent:hover{background:var(--action-hover);border-color:var(--action-hover)}
-.btn--lg{height:52px;padding:0 32px;font-size:16px}
-.btn--lime{background:var(--lime);border-color:var(--lime);color:var(--primary)}
-.btn--lime:hover{background:var(--accent-300);border-color:var(--accent-300)}
-.btn .ms{--ms:18px}
-
-/* type: bold, NITA's steps (60 / 30 / 24 / 18) */
-.t-hero{font-weight:700;letter-spacing:0}
-.t-sec{font-size:30px;line-height:36px;font-weight:700;letter-spacing:0}
-.t-lead{font-weight:400}
-@media (min-width:640px){.t-hero{font-size:60px;line-height:60px}.t-sec{font-size:36px;line-height:40px}}
-h1.t-sec{font-size:36px;line-height:40px;letter-spacing:0}
-@media (min-width:640px){h1.t-sec{font-size:48px;line-height:52px;letter-spacing:0}}
-.t-sub,.fam h3,.reach h2,.app__hi{font-weight:700;letter-spacing:0}
-.card__foot h3,.plan h3,.combo h3,.always h3,.steps b{font-weight:700;letter-spacing:0}
-.head__p{color:var(--text-secondary)}
-
-/* section rhythm: 80px */
-.sec2{padding:var(--section-gap) 0}
-.sec2--paper{background:var(--white);border-block-color:var(--neutral-100)}
-
-/* cards: white, slate hairline, 16px corners, flat until hovered */
-.card,.plan,.combo,.fam,.always,.reach,.frag{border-color:var(--neutral-200);box-shadow:none;border-radius:var(--radius-2xl)}
-.card,.plan,.combo,.fam,.fam--link{transition:box-shadow .15s cubic-bezier(.4,0,.2,1),border-color .15s cubic-bezier(.4,0,.2,1)}
-.card:hover,.plan:hover,.combo:hover,.fam:hover,.fam--link:hover{box-shadow:var(--shadow-xl)}
-.plan--hot{border-color:var(--action);box-shadow:var(--shadow-lg)}
-.plan__tag{background:var(--action)}
-
-/* icon tiles: emerald-50 circle, emerald-600 glyph */
-.fam__ico,.sys__ico,.wait__ico{border-radius:var(--radius-full);background:var(--accent-50);color:var(--accent-600);border:0}
-.fam__ico{width:56px;height:56px}.fam__ico .ms{--ms:26px}
-.sys__ico{width:48px;height:48px}
-.checks .ck{background:var(--accent-50);color:var(--accent-700)}
-.ghana__list :is(svg,.ms),.addons :is(svg,.ms),.gets :is(svg,.ms),.app__nav li.on :is(svg,.ms){color:var(--accent-600)}
-.sys__does li::before{background:var(--accent-600)}
-.steps__n{color:var(--accent-700)}
-.mono b{color:var(--accent-700)}
-
-/* ruled lists keep their rules, in slate */
-.sys,.addons,.gets,.steps{border-top-color:var(--primary)}
-.kv div.kv__tot{border-top-color:var(--primary)}
-.app__date{border-bottom-color:var(--primary)}
-
-/* dark bands: deep green, 24px corners, the light text NITA uses */
-.close,.cta--dark{background:var(--primary);border-color:var(--primary);border-radius:var(--radius-3xl)}
-.close p,.cta--dark .t-lead{color:var(--accent-100)}
-.close .btn:not(.btn--lime),.cta--dark .btn:not(.btn--lime){background:transparent;color:var(--white);border-color:rgba(255,255,255,.35)}
-.close .btn:not(.btn--lime):hover,.cta--dark .btn:not(.btn--lime):hover{background:rgba(255,255,255,.1)}
-.link--light{text-decoration-color:rgba(255,255,255,.45)}
-
-/* status pills */
-.st{font-weight:600}
-
-/* footer: dark green, as NITA closes its pages */
-.ft{background:var(--primary);border-top:0;color:var(--white)}
-.ft h2,.ft h3,.ft h4{color:var(--white);font-weight:700;font-size:14px}
-.ft__grid p,.ft li a,.ft__btm{color:var(--accent-100)}
-.ft li a:hover{color:var(--white)}
-.ft__btm{border-top-color:rgba(255,255,255,.15)}
-.ft .brand__name{color:var(--white)}
-.ft .link,.ft a.link{color:var(--white)}
-
-:focus-visible{outline-color:var(--accent-600)}
-.ft :focus-visible,.close :focus-visible,.lead :focus-visible{outline-color:var(--lime)}
+/* cards lift a little when pointed at (NITA's hover), still flat at rest */
+.card,.plan,.combo,.fam--link{transition:box-shadow .15s cubic-bezier(.22,.7,.26,1),border-color .15s cubic-bezier(.22,.7,.26,1),transform .15s cubic-bezier(.22,.7,.26,1)}
+.card:hover,.plan:hover,.combo:hover,.fam--link:hover{box-shadow:var(--shadow-lg);border-color:var(--border-hover);transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.card:hover,.plan:hover,.combo:hover,.fam--link:hover{transform:none}}

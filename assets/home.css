@@ -93,25 +93,9 @@
   .addons,.gets{grid-template-columns:1fr}
 }
 
-/* ============ NITA layer: the hero is a dark green band ============
-   Two-tone heading as on nita.gov.gh: the first words in emerald, the end in white
-   (emerald-400 on #00342b is 7.0:1). The owner's screen stays white on the right. */
-.lead{background:var(--primary);color:var(--white);padding:72px 0 88px}
-.lead__h{font-size:60px;line-height:60px;font-weight:700;letter-spacing:0;color:var(--accent-400)}
-.lead__h span{color:var(--white)}
-.lead__p{font-size:18px;line-height:29px;color:var(--accent-100)}
-.lead__note{color:var(--accent-200)}
-.lead .btn--dark{background:var(--accent-600);border-color:var(--accent-600);color:var(--neutral-950)}
-.lead .btn--dark:hover{background:var(--accent-500);border-color:var(--accent-500)}
-.lead .btn:not(.btn--dark){background:transparent;color:var(--white);border-color:rgba(255,255,255,.35)}
-.lead .link{color:var(--white);text-decoration-color:rgba(255,255,255,.45)}
-.lead .pill{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:var(--accent-100)}
-.lead .pill__dot{background:var(--accent-400)}
-.app{border:0;box-shadow:0 25px 50px -12px rgba(0,0,0,.45);border-radius:var(--radius-3xl)}
-.ghana{background:var(--white);border-block-color:var(--neutral-100)}
-.ghana__list li{font-weight:600}
-.sys__name h3{font-weight:700;letter-spacing:0}
-.addons b,.gets b{font-weight:700;letter-spacing:0}
-@media (max-width:1180px){.lead__h{font-size:48px;line-height:52px}}
-@media (max-width:640px){.lead{padding:40px 0 56px}.lead__h{font-size:38px;line-height:42px}.lead__p{font-size:16px;line-height:24px}}
-.app{color:var(--text-primary)}
+/* Blend: Outfit at 600 with tight tracking; the heading ends in green, a light nod to
+   NITA's two-tone hero (accent-700 on cream is 4.8:1, and this is 60px type). */
+.lead__h{font-weight:600;letter-spacing:-.03em}
+.lead__h span{color:var(--accent-700)}
+.sys__name h3,.addons b,.gets b,.app__hi{font-weight:600}
+.ghana__list :is(svg,.ms){color:var(--accent-700)}

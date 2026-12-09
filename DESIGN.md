@@ -1,6 +1,6 @@
-> **9 Dec 2026:** the site now runs the NITA look (Outfit, Material Symbols Outlined, deep green
-> and emerald on `#f8f9fa`, bold headings). Values are in `assets/tokens.css`; direction in
-> `STYLE.md`. The Geist / cream notes below describe the previous build and the web app.
+> **9 Dec 2026:** words are now in Outfit and icons are Material Symbols Outlined (both from
+> nita.gov.gh); headings 600; the light grey `--text-tertiary` darkened to #6e6b65 so small labels
+> pass 4.5:1. Everything else below still holds. Direction in `STYLE.md`.
 
 # Buscar ERP design stack
 
