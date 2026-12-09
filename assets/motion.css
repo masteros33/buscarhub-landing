@@ -102,7 +102,7 @@
   display:flex;align-items:center;gap:7px;font-size:11px;font-weight:500;
   color:var(--text-secondary);opacity:0;transform:translateY(5px);
 }
-.wrote svg{flex:none;color:var(--state-success-text)}
+.wrote :is(svg,.ms){flex:none;color:var(--state-success-text)}
 .wrote div:nth-child(1){animation:wr1 12s cubic-bezier(.22,.7,.26,1) infinite}
 .wrote div:nth-child(2){animation:wr2 12s cubic-bezier(.22,.7,.26,1) infinite}
 .wrote div:nth-child(3){animation:wr3 12s cubic-bezier(.22,.7,.26,1) infinite}
@@ -255,11 +255,11 @@
   opacity:0;transform:translateY(6px);
 }
 .ptoast b{display:block;font-size:11px;font-weight:500;color:var(--text-primary);margin-bottom:1px}
-.ptoast svg{flex:none;margin-top:1px}
+.ptoast :is(svg,.ms){flex:none;margin-top:1px}
 .ptoast--1{background:var(--state-warning-base);border-color:transparent;animation:tst1 9s cubic-bezier(.22,.7,.26,1) infinite}
-.ptoast--1 svg,.ptoast--1 b{color:var(--state-warning-text)}
+.ptoast--1 :is(svg,.ms),.ptoast--1 b{color:var(--state-warning-text)}
 .ptoast--2{background:var(--state-error-base);border-color:transparent;margin-top:7px;animation:tst2 9s cubic-bezier(.22,.7,.26,1) infinite}
-.ptoast--2 svg,.ptoast--2 b{color:var(--state-error-text)}
+.ptoast--2 :is(svg,.ms),.ptoast--2 b{color:var(--state-error-text)}
 @keyframes tst1{0%,22%{opacity:0;transform:translateY(6px)}28%,88%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(6px)}}
 @keyframes tst2{0%,44%{opacity:0;transform:translateY(6px)}50%,88%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(6px)}}
 

@@ -28,13 +28,19 @@ Direction for the marketing site. Tokens, type and components are in `DESIGN.md`
 
 ## Decisions
 
+Since 9 Dec 2026 the look follows nita.gov.gh (Jude's call): its typeface, icon set, colours,
+buttons and cards, read from its live CSS. Only the look is taken; NITA's crest, logo,
+photographs and words are not used anywhere on this site.
+
 | Decision | Choice |
 |---|---|
-| Page | Cream `--bg-page`, white panels with `--border-default` hairlines |
+| Page | NITA's surface `#f8f9fa`, white cards on slate-200 hairlines that lift (shadow-xl) on hover; dark green `#00342b` bands and footer |
 | Accent | Green only for "this is the action" and "this is fine" |
-| Type | Geist 500 headings at -0.02em; Geist Mono for times, codes and receipt text |
-| Section rhythm | 96px between sections on desktop, 64px on phones |
-| Hero | Left-aligned split: words left, the owner's first screen right (what waits for them across Shop, HRM, Payroll and CRM); one button and a text link |
+| Type | Outfit (as nita.gov.gh): bold 700 headings at normal tracking, 60 / 36 / 24 / 18px; system mono for times, codes and receipt text |
+| Section rhythm | 80px between sections on desktop (NITA's section gap), 64px on phones |
+| Hero | Dark green band, left-aligned split: two-tone heading (emerald, then white, as NITA's), the owner's first screen right; one emerald pill button and a text link |
+| Icons | Material Symbols Outlined (as nita.gov.gh), one `<span class="ms">` per icon, sized with `--ms`, always `aria-hidden` |
+| Buttons | Pills, weight 600; main action deep green `#064e3b`, on dark bands emerald `#009767` with dark text or lime `#c9ee4c` |
 | Lists of things | Ruled rows, not card grids |
 | Motion | Nothing on the home page loops; sections fade up once. The explainers on the other pages pause off screen. With reduced motion everything shows its end state |
 

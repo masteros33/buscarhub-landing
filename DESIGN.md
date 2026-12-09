@@ -1,3 +1,7 @@
+> **9 Dec 2026:** the site now runs the NITA look (Outfit, Material Symbols Outlined, deep green
+> and emerald on `#f8f9fa`, bold headings). Values are in `assets/tokens.css`; direction in
+> `STYLE.md`. The Geist / cream notes below describe the previous build and the web app.
+
 # Buscar ERP design stack
 
 The one source of truth for how the marketing site, the Buscar ERP web app and the

@@ -21,9 +21,9 @@
 .app__body{display:grid;grid-template-columns:168px minmax(0,1fr)}
 .app__nav{list-style:none;margin:0;padding:12px 8px;border-right:1px solid var(--border-default);background:var(--bg-page)}
 .app__nav li{display:flex;align-items:center;gap:10px;height:32px;padding:0 10px;border-radius:var(--radius-lg);font-size:13px;color:var(--text-secondary)}
-.app__nav li svg{flex:none}
+.app__nav li :is(svg,.ms){flex:none}
 .app__nav li.on{background:var(--bg-primary);color:var(--text-primary);font-weight:500;box-shadow:var(--shadow-xs)}
-.app__nav li.on svg{color:var(--accent-700)}
+.app__nav li.on :is(svg,.ms){color:var(--accent-700)}
 .app__main{padding:20px 24px 24px}
 .app__hi{font-size:20px;line-height:28px;font-weight:500;letter-spacing:-.02em}
 .app__date{margin-top:16px;padding-bottom:8px;border-bottom:1px solid var(--neutral-950);font-size:13px;font-weight:500}
@@ -41,7 +41,7 @@
 .ghana__list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 .ghana__list li{display:flex;align-items:center;gap:12px;padding:20px 20px 20px 0;font-size:14px;line-height:20px;font-weight:500}
 .ghana__list li+li{padding-left:20px;border-left:1px solid var(--border-default)}
-.ghana__list svg{flex:none;color:var(--accent-700)}
+.ghana__list :is(svg,.ms){flex:none;color:var(--accent-700)}
 
 /* ============ the four systems: ruled rows, the same room each ============ */
 .sys{list-style:none;margin:0;padding:0;border-top:1px solid var(--neutral-950)}
@@ -58,7 +58,7 @@
 /* ============ add-ons and what every business gets: two ruled columns ============ */
 .addons,.gets{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;border-top:1px solid var(--neutral-950)}
 .addons li,.gets li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--border-default)}
-.addons svg,.gets svg{grid-row:span 2;margin-top:2px;color:var(--accent-700)}
+.addons :is(svg,.ms),.gets :is(svg,.ms){grid-row:span 2;margin-top:2px;color:var(--accent-700)}
 .addons b,.gets b{font-size:17px;line-height:24px;font-weight:500;letter-spacing:-.01em}
 .addons span,.gets span{font-size:14px;line-height:22px;color:var(--text-secondary)}
 
@@ -92,3 +92,26 @@
   .sys>li .frag,.sys>li .sys__does{grid-column:auto;grid-row:auto}
   .addons,.gets{grid-template-columns:1fr}
 }
+
+/* ============ NITA layer: the hero is a dark green band ============
+   Two-tone heading as on nita.gov.gh: the first words in emerald, the end in white
+   (emerald-400 on #00342b is 7.0:1). The owner's screen stays white on the right. */
+.lead{background:var(--primary);color:var(--white);padding:72px 0 88px}
+.lead__h{font-size:60px;line-height:60px;font-weight:700;letter-spacing:0;color:var(--accent-400)}
+.lead__h span{color:var(--white)}
+.lead__p{font-size:18px;line-height:29px;color:var(--accent-100)}
+.lead__note{color:var(--accent-200)}
+.lead .btn--dark{background:var(--accent-600);border-color:var(--accent-600);color:var(--neutral-950)}
+.lead .btn--dark:hover{background:var(--accent-500);border-color:var(--accent-500)}
+.lead .btn:not(.btn--dark){background:transparent;color:var(--white);border-color:rgba(255,255,255,.35)}
+.lead .link{color:var(--white);text-decoration-color:rgba(255,255,255,.45)}
+.lead .pill{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:var(--accent-100)}
+.lead .pill__dot{background:var(--accent-400)}
+.app{border:0;box-shadow:0 25px 50px -12px rgba(0,0,0,.45);border-radius:var(--radius-3xl)}
+.ghana{background:var(--white);border-block-color:var(--neutral-100)}
+.ghana__list li{font-weight:600}
+.sys__name h3{font-weight:700;letter-spacing:0}
+.addons b,.gets b{font-weight:700;letter-spacing:0}
+@media (max-width:1180px){.lead__h{font-size:48px;line-height:52px}}
+@media (max-width:640px){.lead{padding:40px 0 56px}.lead__h{font-size:38px;line-height:42px}.lead__p{font-size:16px;line-height:24px}}
+.app{color:var(--text-primary)}
